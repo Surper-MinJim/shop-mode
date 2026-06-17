@@ -1,0 +1,8 @@
+node_modules/
+经营文档/
+经营截图/
+deepseek/
+customer_data.json
+.DS_Store
+Thumbs.db
+deploy/
